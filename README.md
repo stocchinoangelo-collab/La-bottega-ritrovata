@@ -10,6 +10,10 @@ Catalogo di arredi vintage, collezionismo e idee regalo in zona Cagliari.
 3. Carica in `images/` una foto d’insieme, una della targhetta quando presente e i dettagli che documentano condizioni o difetti. Conserva una foto originale quando usi un’ambientazione creata con IA e indica la modifica. Se una scheda dedicata esiste, allinea testo, prezzo e foto anche in quella pagina.
 4. Aggiorna il registro dopo ogni cambio. Verifica sul sito il prezzo, il pulsante WhatsApp e il collegamento a Subito. Il messaggio precompilato deve riportare il codice dell’articolo.
 
+## Collegare un annuncio eBay
+
+Quando l’inserzione è pubblica, aggiungi alla scheda dell’articolo in `index.html` il suo numero eBay di 12 cifre nel campo `ebayId`. Apri il pulsante **Vedi su eBay** nella vetrina e verifica che mostri l’annuncio corretto. Quando la vendita si chiude, aggiorna lo stato della scheda e chiudi gli annunci ancora aperti.
+
 ## Richieste e vendite
 
 Nel registro di Mercurio, inserisci una riga per trattativa con data, codice dell’articolo, canale ed esito. Quando si chiude una vendita, registra l’incasso e i costi effettivi. Per il conto vendita, annota separatamente gli importi concordati e i versamenti al proprietario.
